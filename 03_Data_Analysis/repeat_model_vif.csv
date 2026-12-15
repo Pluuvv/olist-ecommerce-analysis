@@ -1,0 +1,44 @@
+term,vif
+z_freight,2.3615866686684255
+z_log_price,2.267557915275903
+"C(review_bucket, Treatment(""4-5""))[T.1-2]",1.2194100996979877
+is_late,1.2110992856120844
+"C(customer_state, Treatment(""SP""))[T.RJ]",1.1825283529479456
+"C(customer_state, Treatment(""SP""))[T.MG]",1.1572928635853712
+"C(category_group, Treatment(""lainnya""))[T.bed_bath_table]",1.1034192188395227
+"C(category_group, Treatment(""lainnya""))[T.health_beauty]",1.0967966967536016
+"C(customer_state, Treatment(""SP""))[T.RS]",1.0905304185999947
+"C(category_group, Treatment(""lainnya""))[T.watches_gifts]",1.0850445088082246
+"C(category_group, Treatment(""lainnya""))[T.sports_leisure]",1.08331069941016
+"C(category_group, Treatment(""lainnya""))[T.telephony]",1.0825591980421951
+"C(customer_state, Treatment(""SP""))[T.PR]",1.0789400827504965
+"C(customer_state, Treatment(""SP""))[T.BA]",1.0778165002033162
+"C(category_group, Treatment(""lainnya""))[T.computers_accessories]",1.0755598315396762
+"C(category_group, Treatment(""lainnya""))[T.housewares]",1.0703737712698937
+"C(category_group, Treatment(""lainnya""))[T.furniture_decor]",1.070178844562055
+"C(customer_state, Treatment(""SP""))[T.SC]",1.0620835155207768
+"C(customer_state, Treatment(""SP""))[T.PE]",1.0528960251106207
+"C(customer_state, Treatment(""SP""))[T.CE]",1.0454340840736187
+"C(customer_state, Treatment(""SP""))[T.GO]",1.0378100024454864
+"C(customer_state, Treatment(""SP""))[T.PA]",1.0377333345035624
+"C(customer_state, Treatment(""SP""))[T.ES]",1.037521905779849
+"C(customer_state, Treatment(""SP""))[T.DF]",1.0370512239616356
+"C(customer_state, Treatment(""SP""))[T.MA]",1.0368835941388161
+"C(customer_state, Treatment(""SP""))[T.PB]",1.0268714270302883
+"C(customer_state, Treatment(""SP""))[T.MT]",1.0235893274910937
+"C(customer_state, Treatment(""SP""))[T.PI]",1.022771726176924
+"C(review_bucket, Treatment(""4-5""))[T.3]",1.0224643954646737
+"C(payment_type, Treatment(""credit_card""))[T.boleto]",1.021101197121195
+"C(customer_state, Treatment(""SP""))[T.RN]",1.0204635493363083
+"C(customer_state, Treatment(""SP""))[T.AL]",1.018973081889553
+"C(customer_state, Treatment(""SP""))[T.SE]",1.0142415199105446
+"C(customer_state, Treatment(""SP""))[T.MS]",1.0140557666576362
+"C(customer_state, Treatment(""SP""))[T.RO]",1.0135336716006116
+"C(customer_state, Treatment(""SP""))[T.TO]",1.0121856128136784
+"C(payment_type, Treatment(""credit_card""))[T.voucher]",1.0098473667941599
+"C(review_bucket, Treatment(""4-5""))[T.tanpa review]",1.0088373656758205
+"C(payment_type, Treatment(""credit_card""))[T.debit_card]",1.0063196880512626
+"C(customer_state, Treatment(""SP""))[T.AM]",1.0062601526031008
+"C(customer_state, Treatment(""SP""))[T.AC]",1.004242627436721
+"C(customer_state, Treatment(""SP""))[T.RR]",1.002846081968668
+"C(customer_state, Treatment(""SP""))[T.AP]",1.0026503262183475

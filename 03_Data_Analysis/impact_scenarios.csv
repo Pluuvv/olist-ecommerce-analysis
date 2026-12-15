@@ -1,0 +1,5 @@
+skenario,delta_review_points,delta_repeat_customers,delta_repeat_rate_pp,delta_revenue_brl,asumsi
+Baseline,0.0,0.0,0.0,0.0,kondisi saat ini (late rate AL/MA/SE di atas rata-rata nasional)
+Konservatif,0.2226080384603688,0.0,0.0,0.0,efek repeat -0.01 pp; gap review 1.98 poin; 1 order per pelanggan baru
+Moderat,0.2270227711430993,0.8283193502404502,0.05866284350144831,113.51288487316896,efek repeat 0.52 pp; gap review 2.02 poin; 1 order per pelanggan baru
+Optimis,0.23143750382582978,1.585403119945719,0.11228067421711892,434.52729138760355,efek repeat 0.99 pp; gap review 2.06 poin; 2 order per pelanggan baru
