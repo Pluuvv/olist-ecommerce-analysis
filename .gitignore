@@ -1,0 +1,5 @@
+﻿.env
+*.twbx
+.ipynb_checkpoints/
+Thumbs.db
+desktop.ini

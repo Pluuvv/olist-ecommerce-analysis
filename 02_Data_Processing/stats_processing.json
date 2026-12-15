@@ -1,0 +1,210 @@
+{
+  "n_orders_total": 99441,
+  "n_delivered": 96470,
+  "n_master": 96470,
+  "pct_delivered_of_all": 97.01,
+  "n_customers": 93350,
+  "n_repeat_customers": 2801,
+  "repeat_rate": 3.0,
+  "n_onetime_customers": 90549,
+  "pct_onetime": 97.0,
+  "revenue_total": 13220248.93,
+  "late_orders": 6534,
+  "late_pct": 6.77,
+  "ontime_pct": 93.23,
+  "avg_delay_late": 10.62,
+  "median_delay_late": 7.0,
+  "max_delay": 188,
+  "delivery_mean": 12.56,
+  "delivery_median": 10.217476851851853,
+  "delivery_p95": 29.27,
+  "delivery_max": 209.63,
+  "review_mean_all": 4.156,
+  "review_mean_late": 2.27,
+  "review_mean_ontime": 4.29,
+  "review_gap": 2.02,
+  "review_n_late": 6381,
+  "review_n_ontime": 89443,
+  "mannwhitney_U": 103305546.0,
+  "mannwhitney_p": 0.0,
+  "first_late_repeat_rate": 2.52,
+  "first_ontime_repeat_rate": 3.04,
+  "first_repeat_gap_pp": 0.52,
+  "chi2": 5.286,
+  "chi2_p": 0.021502969886663503,
+  "chi2_dof": 1,
+  "n_first_orders": 93350,
+  "worst_states": [
+    {
+      "state": "AL",
+      "orders": 397,
+      "late_rate": 21.41,
+      "avg_review": 3.85
+    },
+    {
+      "state": "MA",
+      "orders": 717,
+      "late_rate": 17.43,
+      "avg_review": 3.83
+    },
+    {
+      "state": "SE",
+      "orders": 335,
+      "late_rate": 15.22,
+      "avg_review": 3.91
+    },
+    {
+      "state": "PI",
+      "orders": 476,
+      "late_rate": 13.87,
+      "avg_review": 3.99
+    },
+    {
+      "state": "CE",
+      "orders": 1279,
+      "late_rate": 13.76,
+      "avg_review": 3.94
+    }
+  ],
+  "best_states": [
+    {
+      "state": "PR",
+      "orders": 4923,
+      "late_rate": 4.04
+    },
+    {
+      "state": "RO",
+      "orders": 243,
+      "late_rate": 2.88
+    },
+    {
+      "state": "AM",
+      "orders": 145,
+      "late_rate": 2.76
+    }
+  ],
+  "monthly_first": "2016-09",
+  "monthly_last": "2018-08",
+  "monthly_peak_orders": {
+    "month": "2017-11",
+    "orders": 7288
+  },
+  "top_categories": [
+    {
+      "category": "health_beauty",
+      "revenue": 1234056.51,
+      "orders": 8614
+    },
+    {
+      "category": "watches_gifts",
+      "revenue": 1166619.18,
+      "orders": 5475
+    },
+    {
+      "category": "bed_bath_table",
+      "revenue": 1029620.27,
+      "orders": 9206
+    },
+    {
+      "category": "sports_leisure",
+      "revenue": 954214.99,
+      "orders": 7491
+    },
+    {
+      "category": "computers_accessories",
+      "revenue": 890002.45,
+      "orders": 6512
+    },
+    {
+      "category": "furniture_decor",
+      "revenue": 709770.47,
+      "orders": 6190
+    },
+    {
+      "category": "housewares",
+      "revenue": 615111.33,
+      "orders": 5680
+    },
+    {
+      "category": "cool_stuff",
+      "revenue": 609986.77,
+      "orders": 3528
+    },
+    {
+      "category": "auto",
+      "revenue": 579078.13,
+      "orders": 3791
+    },
+    {
+      "category": "toys",
+      "revenue": 472059.95,
+      "orders": 3788
+    }
+  ],
+  "top10_cat_revenue_share": 62.48,
+  "late_bucket_review": {
+    "On time": 4.29,
+    "Late 1-3d": 3.291,
+    "Late 4-7d": 2.103,
+    "Late >7d": 1.696
+  },
+  "late_bucket_orders": {
+    "On time": 89936,
+    "Late 1-3d": 1870,
+    "Late 4-7d": 1802,
+    "Late >7d": 2862
+  },
+  "payment_mix": {
+    "credit_card": 76.64,
+    "boleto": 19.89,
+    "voucher": 1.93,
+    "debit_card": 1.54
+  },
+  "cohort_rows": 219,
+  "cohort_month1_avg": 5.45,
+  "rfm_segments": [
+    {
+      "segment": "Baru / Terbaru",
+      "customers": 33854,
+      "cust_pct": 36.27,
+      "revenue": 4298016.97,
+      "rev_pct": 27.87
+    },
+    {
+      "segment": "Lapsed Bernilai Rendah",
+      "customers": 23680,
+      "cust_pct": 25.37,
+      "revenue": 1511698.04,
+      "rev_pct": 9.8
+    },
+    {
+      "segment": "Lapsed Bernilai Tinggi",
+      "customers": 21738,
+      "cust_pct": 23.29,
+      "revenue": 5746387.56,
+      "rev_pct": 37.26
+    },
+    {
+      "segment": "Baru Bernilai Tinggi",
+      "customers": 11277,
+      "cust_pct": 12.08,
+      "revenue": 3000623.07,
+      "rev_pct": 19.46
+    },
+    {
+      "segment": "Loyal Aktif",
+      "customers": 1544,
+      "cust_pct": 1.65,
+      "revenue": 486018.12,
+      "rev_pct": 3.15
+    },
+    {
+      "segment": "Repeat Berisiko",
+      "customers": 1257,
+      "cust_pct": 1.35,
+      "revenue": 378339.09,
+      "rev_pct": 2.45
+    }
+  ],
+  "rfm_n": 93350
+}
