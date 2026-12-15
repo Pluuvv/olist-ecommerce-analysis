@@ -31,6 +31,7 @@ Seluruh angka pada laporan berasal dari query SQL dan output notebook, bukan asu
 | Review rata-rata | 4,16 |
 | Review order telat vs tepat waktu | 2,27 vs 4,29 |
 | Repeat rate order pertama tepat waktu vs telat | 3,04% vs 2,52% (chi-square p = 0,0215, V = 0,0075) |
+| OR telat terhadap repeat (adjusted) | 0,852 (95% CI 0,715–1,016; p = 0,0747) |
 | Retensi cohort bulan ke-1 / 2 / 3 | 0,47% / 0,34% / 0,25% |
 
 ## Struktur folder
@@ -38,9 +39,20 @@ Seluruh angka pada laporan berasal dari query SQL dan output notebook, bukan asu
 ```
 01_Database/          dump MySQL (database.sql), ERD, dokumentasi database
 02_Data_Processing/   notebook cleaning, dataset bersih, statistik processing
-03_Data_Analysis/     queries.sql, notebook analisis, workbook Tableau, figure, screenshot
+03_Data_Analysis/     queries.sql, notebook analisis, dashboard.twbx, figure, screenshot
 04_Laporan/           laporan_uas.pdf (7 bab)
 ```
+
+## Dashboard Tableau
+
+Empat halaman interaktif: **Ringkasan Eksekutif**, **Operasional Pengiriman**,
+**Retensi Pelanggan**, dan **Drivers & Impact** (forest plot OR + CI, repeat per
+kategori, skenario review).
+
+- Tableau Public: <https://public.tableau.com/app/profile/yanuar.arifin.ilham/viz/OlistEcommerceAnalysis_17973353996430/RingkasanEksekutif>
+- Workbook: `03_Data_Analysis/dashboard.twbx` (data ter-ekstrak)
+- Screenshot: `03_Data_Analysis/screenshot_dashboard/` (4 halaman)
+- Sumber data halaman 4: `03_Data_Analysis/tableau_data/d4_*.csv`
 
 ## Catatan metodologi
 
