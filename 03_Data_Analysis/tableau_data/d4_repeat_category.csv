@@ -1,0 +1,13 @@
+jenis,label,n,rate,ci_low,ci_high
+kelompok,Consumable/gadget/lainnya,56494,0.02731,0.026,0.02869
+kelompok,Durable/rumah tangga,36856,0.03413,0.03233,0.03604
+kategori,electronics,2460,0.01626,0.01196,0.02207
+kategori,musical_instruments,596,0.01678,0.00914,0.03061
+kategori,consoles_games,995,0.01809,0.01147,0.02841
+kategori,cool_stuff,3470,0.01844,0.01447,0.02348
+kategori,luggage_accessories,989,0.01921,0.01233,0.02981
+kategori,bed_bath_table,8768,0.04437,0.04025,0.04888
+kategori,furniture_decor,5903,0.04591,0.04086,0.05155
+kategori,furniture_living_room,389,0.04627,0.02947,0.07195
+kategori,fashion_bags_accessories,1694,0.05667,0.04663,0.06872
+kategori,home_appliances,675,0.08741,0.06837,0.11112
