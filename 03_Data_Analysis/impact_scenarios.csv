@@ -1,5 +1,5 @@
-skenario,delta_review_points,delta_repeat_customers,delta_repeat_rate_pp,delta_revenue_brl,asumsi
-Baseline,0.0,0.0,0.0,0.0,kondisi saat ini (late rate AL/MA/SE di atas rata-rata nasional)
-Konservatif,0.2226080384603688,0.0,0.0,0.0,efek repeat -0.01 pp; gap review 1.98 poin; 1 order per pelanggan baru
-Moderat,0.2270227711430993,0.8283193502404502,0.05866284350144831,113.51288487316896,efek repeat 0.52 pp; gap review 2.02 poin; 1 order per pelanggan baru
-Optimis,0.23143750382582978,1.585403119945719,0.11228067421711892,434.52729138760355,efek repeat 0.99 pp; gap review 2.06 poin; 2 order per pelanggan baru
+skenario,delta_review_points,delta_repeat_customers,delta_repeat_rate_pp,delta_revenue_brl,asumsi,flip_order,gap_review_dipakai,avg_review_3state_before,avg_review_3state_after,delta_review_3state,avg_review_nasional_before,avg_review_nasional_after,delta_review_nasional
+Baseline,0.0,0.0,0.0,0.0,kondisi saat ini (late rate AL/MA/SE di atas rata-rata nasional),0.0,0.0,3.8541666666666665,3.8541666666666665,0.0,4.155879529136751,4.155879529136751,0.0
+Konservatif,0.2226080384603688,0.0,0.0,0.0,efek repeat -0.01 pp; gap review 1.98 poin; 1 order per pelanggan baru,162.85792474344356,1.9806162226198953,3.8541666666666665,4.078166005367413,0.22399933870074612,4.155879529136751,4.159245690513118,0.003366161376367866
+Moderat,0.2270227711430993,0.8283193502404502,0.05866284350144831,113.51288487316896,efek repeat 0.52 pp; gap review 2.02 poin; 1 order per pelanggan baru,162.85792474344356,2.0198955371964127,3.8541666666666665,4.0826083301294105,0.22844166346274367,4.155879529136751,4.159312447772858,0.0034329186361073518
+Optimis,0.23143750382582978,1.585403119945719,0.11228067421711892,434.52729138760355,efek repeat 0.99 pp; gap review 2.06 poin; 2 order per pelanggan baru,162.85792474344356,2.05917485177293,3.8541666666666665,4.087050654891408,0.2328839882247412,4.155879529136751,4.1593792050325975,0.0034996758958468375
