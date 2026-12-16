@@ -14,7 +14,7 @@ Analisis retensi pelanggan dan dampak keterlambatan pengiriman pada marketplace 
 
 ## Ringkasan
 
-Olist mencatat **96.470 order delivered** dari 99.441 order (97,01%). Namun hanya **2.801 dari 93.350 pelanggan (3,00%)** yang pernah membeli lebih dari sekali — artinya 97% pelanggan berhenti setelah transaksi pertama.
+Olist mencatat **96.470 order delivered** dari 99.441 order (97,01%). Namun hanya **2.801 dari 93.350 pelanggan (3,00%)** yang pernah membeli lebih dari sekali — artinya 97% pelanggan hanya bertransaksi sekali selama periode data.
 
 Proyek ini mengukur seberapa besar masalah tersebut, menguji apakah keterlambatan pengiriman berkaitan dengan kepuasan dan pembelian ulang, lalu menyajikannya dalam dashboard empat halaman. Seluruh angka dihitung dari basis data dan output notebook, bukan estimasi manual.
 
@@ -43,7 +43,7 @@ Proyek ini mengukur seberapa besar masalah tersebut, menguji apakah keterlambata
 **Insight utama**
 
 - **Retensi adalah masalah struktural.** Repeat rate 3,00% jauh di bawah ekspektasi marketplace; 90.549 pelanggan hanya bertransaksi sekali.
-- **Keterlambatan menurunkan kepuasan secara kuat.** Review turun dari 4,29 menjadi 2,27 dan semakin buruk seiring bertambahnya hari keterlambatan (1,70 untuk keterlambatan >7 hari).
+- **Keterlambatan berkaitan kuat dengan kepuasan yang lebih rendah.** Review turun dari 4,29 menjadi 2,27 dan semakin rendah seiring bertambahnya hari keterlambatan (1,70 untuk keterlambatan >7 hari).
 - **Keterlambatan bukan penjelas utama retensi.** Secara bivariat, order pertama yang telat berasosiasi dengan repeat rate lebih rendah (2,52% vs 3,04%; p = 0,0215), tetapi setelah disesuaikan dengan kovariat, OR = 0,852 dan tidak signifikan pada α = 5% (p = 0,0747). Arah asosiasi konsisten, namun efeknya kecil dan tidak stabil.
 - **Keterlambatan terkonsentrasi secara geografis.** Late rate tertinggi berada di AL (21,41%), MA (17,43%), dan SE (15,22%); SP tetap menjadi pasar terbesar dengan 40.494 order.
 - **Nilai terkonsentrasi pada pelanggan yang sudah tidak aktif.** Segmen *Lapsed Bernilai Tinggi* mencakup 23,29% pelanggan tetapi menyumbang 37,26% revenue.
