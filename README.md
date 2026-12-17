@@ -57,6 +57,8 @@ Dashboard terdiri atas empat halaman dengan definisi metrik yang sama dengan not
 3. **Retensi Pelanggan** — repeat rate order pertama tepat waktu vs telat, dilengkapi KPI.
 4. **Drivers & Impact** — forest plot odds ratio dengan interval kepercayaan 95%, repeat rate per kategori/kelompok, dan skenario perbaikan review.
 
+Halaman 1–3 dilengkapi filter **Tahun**, **State**, dan **Payment Type** (dropdown di kanan atas) yang berlaku untuk seluruh visual di halaman tersebut. Halaman Drivers & Impact dilengkapi filter **Model** (baseline dan dua model sensitivitas), **Jenis** (kelompok vs kategori), dan **Skenario** review.
+
 <p align="center">
   <img src="03_Data_Analysis/screenshot_dashboard/dash_overview.png" width="49%" alt="Ringkasan Eksekutif">
   <img src="03_Data_Analysis/screenshot_dashboard/dash_shipping.png" width="49%" alt="Operasional Pengiriman">
@@ -66,7 +68,7 @@ Dashboard terdiri atas empat halaman dengan definisi metrik yang sama dengan not
   <img src="03_Data_Analysis/screenshot_dashboard/dash_drivers.png" width="49%" alt="Drivers & Impact">
 </p>
 
-Workbook siap pakai tersedia di [`03_Data_Analysis/dashboard.twbx`](03_Data_Analysis/dashboard.twbx) (data sudah ter-ekstrak di dalamnya).
+Workbook siap pakai tersedia di [`03_Data_Analysis/dashboard.twbx`](03_Data_Analysis/dashboard.twbx) (data ter-ekstrak dan filter interaktif sudah termasuk di dalamnya).
 
 ## Alur kerja
 
